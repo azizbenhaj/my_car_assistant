@@ -6,6 +6,8 @@ ollama
 
 pandas
 streamlit
+matplotlib
+reportlab
 
 sqlalchemy
 psycopg2
