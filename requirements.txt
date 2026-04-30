@@ -1,0 +1,12 @@
+langchain
+langchain-ollama
+langchain-chroma
+langgraph
+ollama
+
+pandas
+streamlit
+
+sqlalchemy
+psycopg2
+psycopg2-binary
